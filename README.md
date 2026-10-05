@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/surajgaikwad2004/surajgaikwad2004/main/assets/fifa-card.png" width="300" alt="Suraj Gaikwad FIFA Card">
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Suraj%20Gaikwad&fontSize=48&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MCA%20Student%20%7C%20Problem%20Solver&descAlignY=58&descSize=18" width="100%" alt="Suraj Gaikwad header">
 
 <a href="https://git.io/typing-svg">
