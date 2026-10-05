@@ -7,7 +7,7 @@
 </a>
 
 <br>
-
+<img src="https://raw.githubusercontent.com/surajgaikwad2004/surajgaikwad2004/main/assets/fifa-card.png" width="300" alt="Suraj Gaikwad FIFA Card">
 <a href="https://www.linkedin.com/in/suraj-gaikwad-b28b70201"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/surajgaikwad2004"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://leetcode.com/u/surajgaikwad2004/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>
